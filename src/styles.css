@@ -755,40 +755,6 @@ main:focus-visible {
   color: var(--pink);
 }
 
-.contact__email {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.35rem 0.75rem;
-  margin: 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
-  font-size: 0.88rem;
-}
-
-.contact__label {
-  color: var(--mist-soft);
-}
-
-.contact__email a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--mist);
-  text-decoration: underline;
-  text-underline-offset: 0.28em;
-  transition: color 0.16s ease;
-}
-
-.contact__email a:hover {
-  color: var(--pink);
-}
-
-.contact__note {
-  font-size: 0.76rem;
-  color: var(--mist-soft);
-}
-
 /* ------------------------------- footer ------------------------------- */
 
 .site-footer {
@@ -939,7 +905,7 @@ main:focus-visible {
   }
 
   .plate {
-    border-color: var(--mist);
+    border-color: var(--ink);
     background: var(--ink);
   }
 
