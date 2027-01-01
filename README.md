@@ -8,7 +8,7 @@ The site opens on a full-screen intro gate with a live character-grid "GENESIS" 
 
 ## Live
 
-- Vercel: https://genesis-portfolio-genesis26s-projects.vercel.app
+- Vercel: https://genesis-portfolio-five.vercel.app
 - Repo: https://github.com/quadton/genesis-portfolio
 
 ## Palette (60 / 30 / 10)
