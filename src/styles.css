@@ -905,7 +905,7 @@ main:focus-visible {
   }
 
   .plate {
-    border-color: var(--ink);
+    border-color: var(--mist);
     background: var(--ink);
   }
 
