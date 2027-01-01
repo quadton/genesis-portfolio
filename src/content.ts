@@ -14,9 +14,6 @@ export type Project = {
   tint: Tint;
 };
 
-/* PLACEHOLDER: replace with Genesis's real email address, then it goes live on the site. */
-export const EMAIL = "your-email@example.com";
-
 export const PROJECTS: Project[] = [
   {
     id: "quadton-doctor",

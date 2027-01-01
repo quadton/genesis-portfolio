@@ -3,7 +3,7 @@ import { animate } from "motion";
 import { Intro } from "./components/Intro";
 import { GlyphField } from "./components/GlyphField";
 import { ProjectPlate } from "./components/ProjectPlate";
-import { EMAIL, LINKS, PROJECTS, TOOLS } from "./content";
+import { LINKS, PROJECTS, TOOLS } from "./content";
 
 type Phase = "intro" | "leaving" | "main";
 
@@ -188,13 +188,6 @@ export function App() {
                   Quadton org
                 </a>
               </div>
-              <p className="contact__email" data-enter>
-                <span className="contact__label">email</span>
-                <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
-                <span className="contact__note">
-                  placeholder, Genesis fills this in at src/content.ts
-                </span>
-              </p>
             </div>
           </section>
         </main>

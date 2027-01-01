@@ -57,7 +57,6 @@ Everything a reader sees lives in `src/content.ts`:
 - `PROJECTS`: the three project plates, their copy, stack and ASCII diagrams.
 - `TOOLS`: the toolchain rows.
 - `LINKS`: GitHub profile and Quadton org.
-- `EMAIL`: currently the placeholder `your-email@example.com`. Replace it with the real address; the mail link on the site and the `mailto:` href both use this value.
 
 ## Structure
 
@@ -65,7 +64,7 @@ Everything a reader sees lives in `src/content.ts`:
 index.html
 src/
   App.tsx                  intro gate state, entrance, sections
-  content.ts               projects, tools, links, email placeholder
+  content.ts               projects, tools, links
   styles.css               tokens, layout, responsive, preference media queries
   main.tsx                 entry, fonts
   components/
