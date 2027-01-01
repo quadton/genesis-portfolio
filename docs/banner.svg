@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Genesis portfolio banner: ASCII wordmark GENESIS on ink violet with mint type and a hot pink cursor">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#BFE8D2" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" fill="#17151F"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+  <text xml:space="preserve" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#BFE8D2">
+    <tspan x="70" y="52"> ██████╗  ███████╗ ███╗   ██╗ ███████╗ ███████╗ ██╗ ███████╗</tspan>
+    <tspan x="70" dy="28">██╔════╝  ██╔════╝ ████╗  ██║ ██╔════╝ ██╔════╝ ██║ ██╔════╝</tspan>
+    <tspan x="70" dy="28">██║  ███╗ █████╗   ██╔██╗ ██║ █████╗   ███████╗ ██║ ███████╗</tspan>
+    <tspan x="70" dy="28">██║   ██║ ██╔══╝   ██║╚██╗██║ ██╔══╝   ╚════██║ ██║ ╚════██║</tspan>
+    <tspan x="70" dy="28">╚██████╔╝ ███████╗ ██║ ╚████║ ███████╗ ███████║ ██║ ███████║</tspan>
+    <tspan x="70" dy="28"> ╚═════╝  ╚══════╝ ╚═╝  ╚═══╝ ╚══════╝ ╚══════╝ ╚═╝ ╚══════╝</tspan>
+  </text>
+  <rect x="70" y="240" width="14" height="22" fill="#FF2E88"/>
+  <text x="96" y="258" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" fill="#BFE8D2" fill-opacity="0.86">Genesis, developer under the Quadton name.</text>
+  <text x="70" y="302" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#BFE8D2" fill-opacity="0.7">Quadton Doctor   Quadton Nexora   Quadton Nova</text>
+  <g transform="translate(960, 240)">
+    <rect width="16" height="16" fill="#17151F" stroke="#BFE8D2" stroke-opacity="0.45"/>
+    <rect x="26" width="16" height="16" fill="#BFE8D2"/>
+    <rect x="52" width="16" height="16" fill="#FF2E88"/>
+    <text x="82" y="12" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#BFE8D2" fill-opacity="0.7">60 / 30 / 10</text>
+  </g>
+</svg>
